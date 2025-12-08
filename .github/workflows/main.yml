@@ -1,5 +1,4 @@
 name: Deploy Vite app to GitHub Pages
-
 on:
   push:
     branches: [ "main" ]  # deploy every time you push to main
